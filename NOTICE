@@ -1,0 +1,11 @@
+Swann Recordings, an add-in for Home Assistant
+Copyright (C) 2026 homeassistantvibecoder
+Licensed under the GNU Affero General Public License v3.0 (see LICENSE).
+
+custom_components/swann_timeline/codec.py and media.py come from DVR Bridge
+(https://github.com/Forcky/dvr-bridge, commit 422c60d), Copyright (C) 2026 Patrick Forck and contributors,
+under the same license. codec.py is unchanged; media.py was changed on 2026-12-28 (imports, logger name,
+VideoFrame moved into it).
+
+Not affiliated with or endorsed by Swann Communications, RaySharp or any recorder manufacturer.
+Names are used only to describe what this works with. No vendor software or code is included.

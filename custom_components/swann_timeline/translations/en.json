@@ -1,0 +1,61 @@
+{
+  "title": "Swann Recordings",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Swann recorder",
+        "description": "Use the recorder's own login, not the Swann app's. After a few wrong tries the recorder may lock the account for a while.",
+        "data": {
+          "host": "Recorder address (its IP address on your network)",
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "reconfigure": {
+        "title": "Swann recorder",
+        "description": "Use the recorder's own login, not the Swann app's. After a few wrong tries the recorder may lock the account for a while.",
+        "data": {
+          "host": "Recorder address (its IP address on your network)",
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "cameras": {
+        "title": "Cameras",
+        "description": "Pick the Home Assistant camera that belongs to each channel of the recorder. Leave the others empty.",
+        "data": {
+          "channel_1": "Channel 1",
+          "channel_2": "Channel 2",
+          "channel_3": "Channel 3",
+          "channel_4": "Channel 4",
+          "channel_5": "Channel 5",
+          "channel_6": "Channel 6",
+          "channel_7": "Channel 7",
+          "channel_8": "Channel 8",
+          "channel_9": "Channel 9",
+          "channel_10": "Channel 10",
+          "channel_11": "Channel 11",
+          "channel_12": "Channel 12",
+          "channel_13": "Channel 13",
+          "channel_14": "Channel 14",
+          "channel_15": "Channel 15",
+          "channel_16": "Channel 16",
+          "snapshots": "Take a picture of each camera every 15 minutes"
+        },
+        "data_description": {
+          "snapshots": "Fills the quiet times between clips. Kept for 7 days, about 20 MB a day per camera."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "That's not the right login.",
+      "cannot_connect": "Couldn't reach the recorder. That wasn't a wrong password.",
+      "no_cameras": "Pick at least one camera.",
+      "camera_twice": "The same camera is on two channels."
+    },
+    "abort": {
+      "reconfigure_successful": "Saved.",
+      "single_instance_allowed": "Already set up."
+    }
+  }
+}
